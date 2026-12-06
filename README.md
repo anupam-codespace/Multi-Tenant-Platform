@@ -6,7 +6,6 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A high-performance, multi-tenant backend engine engineered in **Go** for **Quick-Commerce (10-15 minute delivery) and Multi-Store E-Commerce ecosystems**. Designed to solve the demanding challenges of hyper-local dark stores, high-concurrency flash ordering, atomic inventory reservations, and autonomous **Agentic AI shopping workflows**.
-
 ---
 ## Architectural Highlights
 - **Hyper-Local Dark Store Architecture**: Multi-tenant isolation for micro-warehouses (pods) and merchant partners, isolating catalog visibility and stock per geo-cluster.
