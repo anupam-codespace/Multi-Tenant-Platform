@@ -44,3 +44,4 @@ func LoadConfig() error {
 	err = viper.Unmarshal(&Cfg)
 	return err
 }
+
