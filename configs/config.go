@@ -23,6 +23,7 @@ type Config struct {
 	GoogleClientSecret string `mapstructure:"OAUTH_GOOGLE_CLIENT_SECRET"`
 }
 
+
 var Cfg Config
 
 func LoadConfig() error {
