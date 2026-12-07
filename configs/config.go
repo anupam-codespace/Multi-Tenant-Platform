@@ -24,7 +24,9 @@ type Config struct {
 }
 
 
+
 var Cfg Config
+
 
 func LoadConfig() error {
 	viper.AddConfigPath("./")
