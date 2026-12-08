@@ -10,6 +10,7 @@ import (
 	"github.com/go-playground/validator"
 )
 
+
 type ValidationServiceImpl struct{}
 
 func (vs *ValidationServiceImpl) ValidateFilter(filter string) error {
