@@ -18,18 +18,22 @@ func TestInstamartAIAgent_ProcessPrompt(t *testing.T) {
 		t.Fatalf("agent failed processing prompt: %v", err)
 	}
 
+	
 	if result.DarkStore == nil || result.DarkStore.Pincode != "560066" {
 		t.Errorf("expected routed to Whitefield 560066, got %+v", result.DarkStore)
 	}
 
+	
 	if len(result.CartItems) == 0 {
 		t.Fatalf("expected non-empty cart items, got %d", len(result.CartItems))
 	}
 
+	
 	if result.Subtotal <= 0 {
 		t.Errorf("expected positive subtotal, got %.2f", result.Subtotal)
 	}
 
+	
 	// Verify that execution plan logs tool calls
 	foundDarkStoreTool := false
 	for _, step := range result.ExecutionPlan {
@@ -39,6 +43,7 @@ func TestInstamartAIAgent_ProcessPrompt(t *testing.T) {
 		}
 	}
 
+	
 	if !foundDarkStoreTool {
 		t.Errorf("expected FindNearestDarkStore tool step in execution plan")
 	}
