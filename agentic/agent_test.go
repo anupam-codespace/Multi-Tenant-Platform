@@ -5,6 +5,7 @@ import (
 	"testing"
 )
 
+
 func TestInstamartAIAgent_ProcessPrompt(t *testing.T) {
 	catalog := NewInMemoryStoreCatalog()
 	agent := NewInstamartAIAgent(catalog)
