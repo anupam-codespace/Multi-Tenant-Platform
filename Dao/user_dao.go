@@ -8,15 +8,18 @@ import (
 	"time"
 )
 
+
 func NewUserDao(db *sql.DB) UserDao {
 	return &UserDaoImpl{
 		db: db,
 	}
 }
 
+
 type UserDaoImpl struct {
 	db *sql.DB
 }
+
 
 func (dao *UserDaoImpl) CreateItems(tx *sql.Tx, items []models.OrderItem) ([]models.OrderItem, error) {
 	var createdItems []models.OrderItem
@@ -41,6 +44,7 @@ func (dao *UserDaoImpl) CreateItems(tx *sql.Tx, items []models.OrderItem) ([]mod
 
 	return createdItems, nil
 }
+
 
 func (dao *UserDaoImpl) GetTotalPriceUnitPrice(tx *sql.Tx, items []models.OrderItem) (float64, []int64, []float64, error) {
 	var totalPrice float64
