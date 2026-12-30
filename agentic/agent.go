@@ -63,9 +63,7 @@ func (a *InstamartAIAgent) ProcessPrompt(ctx context.Context, userPrompt string,
 	var cart []AgentCartItem
 	var subtotal float64
 
-	// 3. Tool Calling Loop: Query, Check Stock, and Substitute
 	for _, ing := range neededIngredients {
-		// Only search if user prompt mentions it or related recipe
 		if !strings.Contains(strings.ToLower(userPrompt), strings.ToLower(ing)) &&
 			!strings.Contains(strings.ToLower(userPrompt), "paneer") &&
 			!strings.Contains(strings.ToLower(userPrompt), "dinner") {
