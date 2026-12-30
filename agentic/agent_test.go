@@ -34,7 +34,6 @@ func TestInstamartAIAgent_ProcessPrompt(t *testing.T) {
 	}
 
 	
-	// Verify that execution plan logs tool calls
 	foundDarkStoreTool := false
 	for _, step := range result.ExecutionPlan {
 		if step.ToolName == "FindNearestDarkStore" {
