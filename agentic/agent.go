@@ -21,7 +21,6 @@ type AgentCartItem struct {
 	OriginalSearch string      `json:"original_search,omitempty"`
 }
 
-// ShoppingAgentResult is the structured output returned by the Agentic AI
 type ShoppingAgentResult struct {
 	Query         string          `json:"query"`
 	DarkStore     *DarkStore      `json:"dark_store"`
@@ -33,7 +32,6 @@ type ShoppingAgentResult struct {
 	ExecutionTime string          `json:"execution_time"`
 }
 
-// InstamartAIAgent coordinates autonomous catalog searching, inventory validation, and substitutions
 type InstamartAIAgent struct {
 	catalog AgentTools
 }
