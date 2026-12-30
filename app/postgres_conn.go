@@ -7,7 +7,6 @@ import (
 
 	_ "github.com/lib/pq"
 )
-
 func ConnectToPostgres() (*sql.DB, error) {
 	dbconnection := fmt.Sprintf("host=%s port=%d user=%s password=%s dbname=%s sslmode=%s",
 		config.Cfg.Host, config.Cfg.PGPort, config.Cfg.PGUser, config.Cfg.PGPassword, config.Cfg.PGDB, config.Cfg.SSLMode)
@@ -16,6 +15,5 @@ func ConnectToPostgres() (*sql.DB, error) {
 	if err != nil {
 		return nil, fmt.Errorf("error opening database connection: %v", err)
 	}
-
 	return db, nil
 }
