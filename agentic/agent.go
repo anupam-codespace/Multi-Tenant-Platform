@@ -84,7 +84,6 @@ func (a *InstamartAIAgent) ProcessPrompt(ctx context.Context, userPrompt string,
 		selected := results[0]
 		substituted := false
 
-		// Check Stock
 		if !selected.InStock {
 			subs, subErr := a.catalog.GetSubstitutions(ctx, selected)
 			if subErr == nil && len(subs) > 0 {
