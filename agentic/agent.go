@@ -58,7 +58,6 @@ func (a *InstamartAIAgent) ProcessPrompt(ctx context.Context, userPrompt string,
 		Status:   "SUCCESS",
 	})
 
-	// Example intent: "paneer butter masala with basmati rice"
 	neededIngredients := []string{"paneer", "butter", "tomato puree", "garam masala", "basmati rice", "coriander"}
 
 	var cart []AgentCartItem
