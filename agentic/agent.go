@@ -42,7 +42,6 @@ func NewInstamartAIAgent(catalog AgentTools) *InstamartAIAgent {
 	}
 }
 
-// ProcessPrompt runs the autonomous Agent loop against a natural language intent
 func (a *InstamartAIAgent) ProcessPrompt(ctx context.Context, userPrompt string, userPincode string) (*ShoppingAgentResult, error) {
 	startTime := time.Now()
 	var plan []AgentPlanStep
