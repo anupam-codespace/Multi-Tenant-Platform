@@ -16,7 +16,6 @@ type ValidationService interface {
 	ValidateFilter(filter string) error
 }
 
-
 func NewValidationService() ValidationService {
 	return &validation_service_impl.ValidationServiceImpl{}
 }
