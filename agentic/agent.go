@@ -7,7 +7,6 @@ import (
 	"time"
 )
 
-// AgentPlanStep captures an action taken by the Agent
 type AgentPlanStep struct {
 	ToolName string `json:"tool_name"`
 	Input    string `json:"input"`
@@ -15,7 +14,6 @@ type AgentPlanStep struct {
 	Status   string `json:"status"`
 }
 
-// AgentCartItem represents an item placed into the customer's cart by the agent
 type AgentCartItem struct {
 	Item           CatalogItem `json:"item"`
 	Quantity       int         `json:"quantity"`
