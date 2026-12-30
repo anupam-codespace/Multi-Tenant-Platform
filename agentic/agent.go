@@ -46,7 +46,6 @@ func (a *InstamartAIAgent) ProcessPrompt(ctx context.Context, userPrompt string,
 	startTime := time.Now()
 	var plan []AgentPlanStep
 
-	// 1. Tool Call: Locate Nearest Instamart Dark Store
 	store, err := a.catalog.FindNearestDarkStore(ctx, userPincode)
 	if err != nil {
 		return nil, fmt.Errorf("failed locating dark store: %w", err)
