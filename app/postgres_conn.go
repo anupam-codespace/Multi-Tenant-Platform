@@ -17,3 +17,4 @@ func ConnectToPostgres() (*sql.DB, error) {
 	}
 	return db, nil
 }
+
